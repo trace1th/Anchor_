@@ -1,0 +1,22 @@
+{
+  "ip": [
+    "128.55.12.110",
+    "128.55.12.167",
+    "208.203.20.42"
+  ],
+  "file": [
+    "read_scan.ko",
+    "load_helper.ko",
+    "sshdlog"
+  ],
+  "process": [
+    "firefox",
+    "python",
+    "scp",
+    "ssh",
+    "sudo",
+    "sshd",
+    "insmod",
+    "lsmod"
+  ]
+}

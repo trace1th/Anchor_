@@ -1,0 +1,24 @@
+{
+  "ip": [
+    "128.55.12.233"
+  ],
+  "file": [
+    "tester",
+    "busybox",
+    "com.bloketech.lockwatch",
+    "toybox",
+    "screencap",
+    "appstarter-instr.apk",
+    "lockwatch-instr.apk",
+    "barephone-instr.apk",
+    "firefox4980.apk",
+    "a64.ko",
+    "msm_g711tlaw.ko",
+    "external.db",
+    "internal.db",
+    "calllog.db",
+    "dialer.db",
+    "calendar.db",
+    "EmailProvider.db"
+  ]
+}

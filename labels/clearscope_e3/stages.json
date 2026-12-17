@@ -1,0 +1,66 @@
+{
+  "initial_compromise": {
+    "domain": [
+      "www.mit.gov.jo"
+    ],
+    "ip": [
+      "153.178.46.202"
+    ],
+    "file": [
+      "/data/data/org.mozilla.fennec_firefox_dev/"
+    ],
+    "process": []
+  },
+  "internal_reconnaissance": {
+    "ip": [
+      "193.72.18.131"
+    ],
+    "file": [],
+    "process": []
+  },
+  "command_and_control": {
+    "ip": [
+      "111.82.111.27",
+      "166.199.230.185",
+      "140.57.183.17",
+      "188.167.106.122"
+    ],
+    "file": [],
+    "process": []
+  },
+  "privilege_escalation": {
+    "ip": [],
+    "file": [
+      "/data/data/org.mozilla.fennec_firefox_dev/shared_files"
+    ],
+    "process": [
+      "shared_files",
+      "installd"
+    ]
+  },
+  "lateral_movement": {
+    "ip": [],
+    "file": [],
+    "process": []
+  },
+  "maintain_persistence": {
+    "ip": [],
+    "file": [
+      "/data/local/tmp",
+      "/data/data/org.mozilla.fennec_firefox_dev/csb.tracee.27331.27355"
+    ],
+    "process": [
+      "csb.tracee.27331.27355"
+    ]
+  },
+  "data_exfiltration": {
+    "ip": [],
+    "file": [],
+    "process": []
+  },
+  "covering_tracks": {
+    "ip": [],
+    "file": [],
+    "process": []
+  }
+}

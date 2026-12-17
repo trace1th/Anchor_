@@ -1,0 +1,60 @@
+{
+  "initial_compromise": {
+    "ip": [
+      "128.55.12.233"
+    ],
+    "file": [
+      "firefox4980.apk",
+      "barephone-instr.apk"
+    ]
+  },
+  "internal_reconnaissance": {
+    "ip": [],
+    "file": [
+      "busybox",
+      "toybox"
+    ]
+  },
+  "command_and_control": {
+    "ip": [
+      "128.55.12.233"
+    ],
+    "file": []
+  },
+  "privilege_escalation": {
+    "ip": [],
+    "file": [
+      "tester",
+      "a64.ko",
+      "msm_g711tlaw.ko"
+    ]
+  },
+  "lateral_movement": {
+    "ip": [],
+    "file": []
+  },
+  "maintain_persistence": {
+    "ip": [],
+    "file": [
+      "com.bloketech.lockwatch",
+      "appstarter-instr.apk",
+      "lockwatch-instr.apk"
+    ]
+  },
+  "data_exfiltration": {
+    "ip": [],
+    "file": [
+      "screencap",
+      "external.db",
+      "internal.db",
+      "calllog.db",
+      "dialer.db",
+      "calendar.db",
+      "EmailProvider.db"
+    ]
+  },
+  "covering_tracks": {
+    "ip": [],
+    "file": []
+  }
+}

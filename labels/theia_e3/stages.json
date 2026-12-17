@@ -1,0 +1,58 @@
+{
+  "initial_compromise": {
+    "ip": [
+      "146.153.68.151",
+      "141.43.176.203"
+    ],
+    "file": [],
+    "process": [
+      "firefox"
+    ]
+  },
+  "internal_reconnaissance": {
+    "ip": [
+      "128.55.12.110"
+    ],
+    "file": [],
+    "process": [
+      "mail"
+    ]
+  },
+  "command_and_control": {
+    "ip": [
+      "149.52.198.23",
+      "141.43.176.203"
+    ],
+    "file": [],
+    "process": []
+  },
+  "privilege_escalation": {
+    "ip": [],
+    "file": [],
+    "process": []
+  },
+  "lateral_movement": {
+    "ip": [],
+    "file": [],
+    "process": []
+  },
+  "maintain_persistence": {
+    "ip": [],
+    "file": [
+      "mail"
+    ],
+    "process": [
+      "mail"
+    ]
+  },
+  "data_exfiltration": {
+    "ip": [],
+    "file": [],
+    "process": []
+  },
+  "covering_tracks": {
+    "ip": [],
+    "file": [],
+    "process": []
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "initial_compromise": {
+    "ip": [
+      "155.162.39.48",
+      "76.56.184.25"
+    ],
+    "file": [],
+    "process": []
+  },
+  "internal_reconnaissance": {
+    "ip": [
+      "128.55.12.10",
+      "128.55.12.67",
+      "128.55.12.110",
+      "128.55.12.55",
+      "128.55.12.1",
+      "128.55.12.141",
+      "128.55.12.166"
+    ],
+    "file": [
+      "netlog"
+    ],
+    "process": []
+  },
+  "command_and_control": {
+    "ip": [
+      "53.158.101.118",
+      "192.113.144.28",
+      "155.162.39.48",
+      "76.56.184.25"
+    ],
+    "file": [
+      "XIM"
+    ],
+    "process": []
+  },
+  "privilege_escalation": {
+    "ip": [],
+    "file": [
+      "minions",
+      "tmux-1002",
+      "XIM"
+    ],
+    "process": []
+  },
+  "lateral_movement": {
+    "ip": [],
+    "file": [],
+    "process": []
+  },
+  "maintain_persistence": {
+    "ip": [],
+    "file": [
+      "sendmail"
+    ],
+    "process": []
+  },
+  "data_exfiltration": {
+    "ip": [],
+    "file": [],
+    "process": []
+  },
+  "covering_tracks": {
+    "ip": [],
+    "file": [],
+    "process": []
+  }
+}

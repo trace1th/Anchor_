@@ -1,0 +1,76 @@
+{
+  "initial_compromise": {
+    "ip": [
+      "208.203.20.42"
+    ],
+    "file": [],
+    "process": [
+      "firefox"
+    ]
+  },
+  "internal_reconnaissance": {
+    "ip": [
+      "128.55.12.167"
+    ],
+    "file": [],
+    "process": [
+      "lsmod"
+    ]
+  },
+  "command_and_control": {
+    "ip": [
+      "208.203.20.42",
+      "128.55.12.110"
+    ],
+    "file": [],
+    "process": [
+      "ssh",
+      "sshd"
+    ]
+  },
+  "privilege_escalation": {
+    "ip": [],
+    "file": [
+      "read_scan.ko",
+      "load_helper.ko"
+    ],
+    "process": [
+      "sudo",
+      "insmod"
+    ]
+  },
+  "lateral_movement": {
+    "ip": [
+      "128.55.12.110"
+    ],
+    "file": [],
+    "process": [
+      "scp",
+      "ssh"
+    ]
+  },
+  "maintain_persistence": {
+    "ip": [],
+    "file": [
+      "sshdlog",
+      "read_scan.ko",
+      "load_helper.ko"
+    ],
+    "process": [
+      "sshd"
+    ]
+  },
+  "data_exfiltration": {
+    "ip": [],
+    "file": [],
+    "process": [
+      "scp",
+      "python"
+    ]
+  },
+  "covering_tracks": {
+    "ip": [],
+    "file": [],
+    "process": []
+  }
+}
