@@ -1,0 +1,67 @@
+[
+  {
+    "id": "browser_or_script_writes_tmp_payload",
+    "summary": "A browser-like or script-like process writing payload-like files to temporary directories is a high-risk staging pattern.",
+    "metadata": {
+      "rule_name": "browser_or_script_writes_tmp_payload",
+      "pattern": "browser-like or script-like process -> WRITE -> /tmp/* or /var/tmp/*",
+      "explanation": "Writing payload-like files to temporary directories is a common staging behavior.",
+      "risk_level": "high"
+    },
+    "process_globs": ["python", "bash", "sh", "curl", "wget", "firefox", "chrome"],
+    "actions": ["WRITE"],
+    "file_globs": ["/tmp/*", "/var/tmp/*"]
+  },
+  {
+    "id": "process_reads_ssh_keys",
+    "summary": "A process reading SSH key material is a high-risk file access pattern.",
+    "metadata": {
+      "rule_name": "process_reads_ssh_keys",
+      "pattern": "process -> READ -> /home/*/.ssh/* or /root/.ssh/*",
+      "explanation": "Reading SSH key material may indicate credential access or lateral movement preparation.",
+      "risk_level": "critical"
+    },
+    "process_globs": ["*"],
+    "actions": ["READ"],
+    "file_globs": ["/home/*/.ssh/*", "/root/.ssh/*"]
+  },
+  {
+    "id": "process_reads_password_material",
+    "summary": "Reading password or token material is a high-risk file access pattern.",
+    "metadata": {
+      "rule_name": "process_reads_password_material",
+      "pattern": "process -> READ -> password config, token file, /etc/shadow, or SAM",
+      "explanation": "Reading password or token material may indicate credential access.",
+      "risk_level": "critical"
+    },
+    "process_globs": ["*"],
+    "actions": ["READ"],
+    "file_globs": ["*/shadow", "*SAM*", "*token*", "*credential*", "*passwd*"]
+  },
+  {
+    "id": "process_writes_service_config",
+    "summary": "Writing a system service definition is a high-risk persistence pattern.",
+    "metadata": {
+      "rule_name": "process_writes_service_config",
+      "pattern": "process -> WRITE -> /etc/systemd/system/*.service",
+      "explanation": "Writing system service definitions may indicate persistence establishment.",
+      "risk_level": "critical"
+    },
+    "process_globs": ["*"],
+    "actions": ["WRITE"],
+    "file_globs": ["/etc/systemd/system/*.service"]
+  },
+  {
+    "id": "process_writes_autorun",
+    "summary": "Writing autorun-related files is a high-risk persistence pattern.",
+    "metadata": {
+      "rule_name": "process_writes_autorun",
+      "pattern": "process -> WRITE -> autorun script, cron entry, startup item, or authorized_keys",
+      "explanation": "Writing autorun-related files may indicate persistence establishment.",
+      "risk_level": "critical"
+    },
+    "process_globs": ["*"],
+    "actions": ["WRITE"],
+    "file_globs": ["*authorized_keys*", "*cron*", "*autostart*", "*startup*"]
+  }
+]
